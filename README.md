@@ -146,6 +146,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [084 - Control Database Access with Roles and Permissions](chapters/084-control-database-access-with-roles-and-permissions.md)
 
+- [085 - Read Query Plans and Improve SQL Performance](chapters/085-read-query-plans-and-improve-sql-performance.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
