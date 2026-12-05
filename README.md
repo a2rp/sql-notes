@@ -142,6 +142,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [082 - Use SQL String, Number, and Date Functions](chapters/082-use-sql-string-number-and-date-functions.md)
 
+- [083 - Use TRUNCATE, Temporary Tables, and Upserts](chapters/083-use-truncate-temporary-tables-and-upserts.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
