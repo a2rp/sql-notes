@@ -138,6 +138,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [080 - Protect Multi-Step Changes with Transactions](chapters/080-protect-multi-step-changes-with-transactions.md)
 
+- [081 - Design Relational Schemas and Normalize Data](chapters/081-design-relational-schemas-and-normalize-data.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
