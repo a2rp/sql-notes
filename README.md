@@ -132,6 +132,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [077 - Use Subqueries to Answer Layered Questions](chapters/077-use-subqueries-to-answer-layered-questions.md)
 
+- [078 - Organize Complex Queries with CTEs](chapters/078-organize-complex-queries-with-ctes.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
