@@ -140,6 +140,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [081 - Design Relational Schemas and Normalize Data](chapters/081-design-relational-schemas-and-normalize-data.md)
 
+- [082 - Use SQL String, Number, and Date Functions](chapters/082-use-sql-string-number-and-date-functions.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
