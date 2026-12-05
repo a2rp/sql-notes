@@ -148,6 +148,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [085 - Read Query Plans and Improve SQL Performance](chapters/085-read-query-plans-and-improve-sql-performance.md)
 
+- [086 - Create Stored Functions, Triggers, and Error Handling](chapters/086-create-stored-functions-triggers-and-error-handling.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
