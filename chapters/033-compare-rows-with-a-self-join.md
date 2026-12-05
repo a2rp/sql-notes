@@ -1,4 +1,4 @@
-| [Previous: Keep Matched and Unmatched Rows with FULL JOIN](032-keep-matched-and-unmatched-rows-with-full-join.md) | [All chapters](./) | [Next: Course list complete](./) |
+| [Previous: Keep Matched and Unmatched Rows with FULL JOIN](032-keep-matched-and-unmatched-rows-with-full-join.md) | [All chapters](./) | [Next: Combine Query Results with UNION](034-combine-query-results-with-union.md) |
 | --- | :---: | ---: |
 
 # 033 - Compare Rows with a SELF JOIN
@@ -127,5 +127,5 @@ ORDER BY employee.employee_id;
 
 The left join preserves every employee. A null manager name indicates that the employee has no matching manager row.
 
-| [Previous: Keep Matched and Unmatched Rows with FULL JOIN](032-keep-matched-and-unmatched-rows-with-full-join.md) | [All chapters](./) | [Course list complete](./) |
+| [Previous: Keep Matched and Unmatched Rows with FULL JOIN](032-keep-matched-and-unmatched-rows-with-full-join.md) | [All chapters](./) | [Next: Combine Query Results with UNION](034-combine-query-results-with-union.md) |
 | --- | :---: | ---: |
