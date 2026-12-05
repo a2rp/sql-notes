@@ -144,6 +144,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [083 - Use TRUNCATE, Temporary Tables, and Upserts](chapters/083-use-truncate-temporary-tables-and-upserts.md)
 
+- [084 - Control Database Access with Roles and Permissions](chapters/084-control-database-access-with-roles-and-permissions.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
