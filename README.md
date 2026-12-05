@@ -126,6 +126,10 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 - [074 - Use the SQL Learning Quick Reference](chapters/074-use-the-sql-learning-quick-reference.md)
 - [075 - Practice SQL with Complete Examples](chapters/075-practice-sql-with-complete-examples.md)
 
+### Section 9 - Extended SQL querying and practical database engineering
+
+- [076 - Find Common and Different Query Rows](chapters/076-find-common-and-different-query-rows.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.

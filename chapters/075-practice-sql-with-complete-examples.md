@@ -1,4 +1,4 @@
-| [Previous: Use the SQL Learning Quick Reference](./074-use-the-sql-learning-quick-reference.md) | [All chapters](./) | [Next: Course list complete](./) |
+| [Previous: Use the SQL Learning Quick Reference](./074-use-the-sql-learning-quick-reference.md) | [All chapters](./) | [Next: Find Common and Different Query Rows](076-find-common-and-different-query-rows.md) |
 | --- | :---: | ---: |
 
 # 075 - Practice SQL with Complete Examples
@@ -190,5 +190,5 @@ The LEFT JOIN keeps members with no sessions in the month. COALESCE displays zer
 
 This completes the current SQL chapter sequence. Continue practicing by changing the sample data, writing your own queries, and checking syntax against your database engine.
 
-| [Previous: Use the SQL Learning Quick Reference](./074-use-the-sql-learning-quick-reference.md) | [All chapters](./) | [Course list complete](./) |
+| [Previous: Use the SQL Learning Quick Reference](./074-use-the-sql-learning-quick-reference.md) | [All chapters](./) | [Next: Find Common and Different Query Rows](076-find-common-and-different-query-rows.md) |
 | --- | :---: | ---: |
