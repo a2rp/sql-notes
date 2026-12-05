@@ -1,4 +1,4 @@
-| [Previous: Write Clear SQL Comments](./046-write-clear-sql-comments.md) | [All chapters](./) | [Next: Course list complete](./) |
+| [Previous: Write Clear SQL Comments](./046-write-clear-sql-comments.md) | [All chapters](./) | [Next: Create a Database for a Learning Project](048-create-a-database.md) |
 | --- | :---: | ---: |
 
 # 047 - Use SQL Operators Correctly
@@ -160,5 +160,5 @@ The query checks status membership, an inclusive subtotal range, a known discoun
 
 Write a query that selects active products in two chosen categories, with a non-null price below a maximum. Use parentheses if you combine AND and OR conditions.
 
-| [Previous: Write Clear SQL Comments](./046-write-clear-sql-comments.md) | [All chapters](./) | [Course list complete](./) |
+| [Previous: Write Clear SQL Comments](./046-write-clear-sql-comments.md) | [All chapters](./) | [Next: Create a Database for a Learning Project](048-create-a-database.md) |
 | --- | :---: | ---: |
