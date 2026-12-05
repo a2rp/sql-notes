@@ -136,6 +136,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [079 - Analyze Rows with Window Functions](chapters/079-analyze-rows-with-window-functions.md)
 
+- [080 - Protect Multi-Step Changes with Transactions](chapters/080-protect-multi-step-changes-with-transactions.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
