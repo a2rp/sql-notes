@@ -134,6 +134,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [078 - Organize Complex Queries with CTEs](chapters/078-organize-complex-queries-with-ctes.md)
 
+- [079 - Analyze Rows with Window Functions](chapters/079-analyze-rows-with-window-functions.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
