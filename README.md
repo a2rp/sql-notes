@@ -130,6 +130,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [076 - Find Common and Different Query Rows](chapters/076-find-common-and-different-query-rows.md)
 
+- [077 - Use Subqueries to Answer Layered Questions](chapters/077-use-subqueries-to-answer-layered-questions.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
