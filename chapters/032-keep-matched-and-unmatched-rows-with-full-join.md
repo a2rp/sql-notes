@@ -1,4 +1,4 @@
-| [Previous: Keep Every Right Row with RIGHT JOIN](031-keep-every-right-row-with-right-join.md) | [All chapters](./) | [Next: Compare Rows with a SELF JOIN](033-compare-rows-with-self-join.md) |
+| [Previous: Keep Every Right Row with RIGHT JOIN](031-keep-every-right-row-with-right-join.md) | [All chapters](./) | [Next: Compare Rows with a SELF JOIN](033-compare-rows-with-a-self-join.md) |
 | --- | :---: | ---: |
 
 # 032 - Keep Matched and Unmatched Rows with FULL JOIN
@@ -125,5 +125,5 @@ FULL OUTER JOIN loans AS l
 
 `CASE` returns a label based on the join result. The full outer join keeps rows from both tables even when the other side is absent.
 
-| [Previous: Keep Every Right Row with RIGHT JOIN](031-keep-every-right-row-with-right-join.md) | [All chapters](./) | [Next: Compare Rows with a SELF JOIN](033-compare-rows-with-self-join.md) |
+| [Previous: Keep Every Right Row with RIGHT JOIN](031-keep-every-right-row-with-right-join.md) | [All chapters](./) | [Next: Compare Rows with a SELF JOIN](033-compare-rows-with-a-self-join.md) |
 | --- | :---: | ---: |

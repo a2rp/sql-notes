@@ -1,4 +1,4 @@
-| [All chapters](./) | [Next: Write Your First SQL Query](002-write-your-first-sql-query.md) |
+| [All chapters](./) | [Next: Understand How SQL Works](002-understand-how-sql-works.md) |
 | --- | ---: |
 
 # 001 - Ask Questions of Data with SQL
@@ -252,5 +252,5 @@ FROM workshops;
 
 The table stores each workshop as a row. The final query returns the three requested columns. Exact support for `INTEGER PRIMARY KEY` and other type behavior depends on the database system; the next lessons will identify such differences when we use them.
 
-| [All chapters](./) | [Next: Write Your First SQL Query](002-write-your-first-sql-query.md) |
+| [All chapters](./) | [Next: Understand How SQL Works](002-understand-how-sql-works.md) |
 | --- | ---: |
