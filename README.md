@@ -154,6 +154,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [088 - Compare SQL Dialects and Choose Portable Patterns](chapters/088-compare-sql-dialects-and-choose-portable-patterns.md)
 
+- [089 - Build a SQL Capstone and Complete the Final Review](chapters/089-build-a-sql-capstone-and-complete-the-final-review.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
