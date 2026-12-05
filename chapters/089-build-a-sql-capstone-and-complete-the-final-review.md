@@ -211,7 +211,7 @@ WHERE b.is_available = TRUE;
 
 Grant a reporting role SELECT on this view using the target database's privilege syntax. Do not also grant it direct access to private member fields unless required.
 
-## Solved final review questions
+## Solved review questions
 
 1. **Why is `email` marked UNIQUE and NOT NULL?** Each member must have an email in this schema, and no two members may share one.
 2. **Why use foreign keys for book owners and loan borrowers?** They prevent references to members that do not exist.
@@ -220,7 +220,7 @@ Grant a reporting role SELECT on this view using the target database's privilege
 5. **Why bind `loan_id` as a parameter?** Parameter binding keeps data separate from SQL code and prevents unsafe string construction.
 6. **Should every table column receive an index?** No. Indexes have storage and write costs and should support measured access patterns.
 
-## Solved final exercises
+## Solved exercises
 
 1. **List members who have never borrowed a book.**
 
