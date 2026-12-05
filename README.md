@@ -152,6 +152,8 @@ Some chapters demonstrate destructive commands such as DROP DATABASE, DROP TABLE
 
 - [087 - Manage Schema Changes, Migrations, and Backups](chapters/087-manage-schema-changes-migrations-and-backups.md)
 
+- [088 - Compare SQL Dialects and Choose Portable Patterns](chapters/088-compare-sql-dialects-and-choose-portable-patterns.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered learning notes.
