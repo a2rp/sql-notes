@@ -131,3 +131,7 @@ Find books priced lower than at least one book in a selected genre. Handle null 
 
 | [Previous: Check Related Rows with EXISTS](038-check-related-rows-with-exists.md) | [All chapters](./) | [Next: Compare with ALL Values](./040-compare-with-all-values.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [ANY and SOME subquery expressions](https://www.postgresql.org/docs/current/functions-subquery.html)

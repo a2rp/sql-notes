@@ -108,3 +108,7 @@ Try combining two message tables by sender, timestamp, and message text. Keep re
 
 | [Previous: Combine Query Results with UNION](034-combine-query-results-with-union.md) | [All chapters](./) | [Next: Group Rows for Summary Reports](./036-group-rows-for-summary-reports.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [UNION ALL](https://www.postgresql.org/docs/current/queries-union.html)

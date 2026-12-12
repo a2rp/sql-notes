@@ -147,3 +147,7 @@ Find learners who have no attempt for a required assessment. Use NOT EXISTS and 
 
 | [Previous: Filter Groups with HAVING](037-filter-groups-with-having.md) | [All chapters](./) | [Next: Compare with ANY Value](./039-compare-with-any-value.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [EXISTS subquery](https://www.postgresql.org/docs/current/functions-subquery.html)

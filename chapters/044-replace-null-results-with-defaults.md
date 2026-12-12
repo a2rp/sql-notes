@@ -131,3 +131,7 @@ Display a fallback for missing descriptions, but keep missing prices numeric. De
 
 | [Previous: Return Categories with CASE](./043-return-categories-with-case.md) | [All chapters](./) | [Next: Create Reusable Queries with Stored Procedures](./045-create-reusable-queries-with-stored-procedures.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [COALESCE](https://www.postgresql.org/docs/current/functions-conditional.html)

@@ -116,3 +116,7 @@ ORDER BY m.member_name;
 
 | [Previous: Keep Matching Rows with INNER JOIN](029-keep-matching-rows-with-inner-join.md) | [All chapters](./) | [Next: Keep Every Right Row with RIGHT JOIN](031-keep-every-right-row-with-right-join.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [LEFT OUTER JOIN](https://www.postgresql.org/docs/current/queries-table-expressions.html)

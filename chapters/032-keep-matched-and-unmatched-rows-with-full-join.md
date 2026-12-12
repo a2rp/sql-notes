@@ -127,3 +127,7 @@ FULL OUTER JOIN loans AS l
 
 | [Previous: Keep Every Right Row with RIGHT JOIN](031-keep-every-right-row-with-right-join.md) | [All chapters](./) | [Next: Compare Rows with a SELF JOIN](033-compare-rows-with-a-self-join.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [FULL OUTER JOIN](https://www.postgresql.org/docs/current/queries-table-expressions.html)

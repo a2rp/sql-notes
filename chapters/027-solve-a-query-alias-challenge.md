@@ -136,3 +136,7 @@ The query returns only the requested bookings, gives each result column a useful
 
 | [Previous: Label Results with Aliases](026-label-results-with-aliases.md) | [All chapters](./) | [Next: Combine Related Tables with Joins](028-combine-related-tables-with-joins.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SELECT aliases](https://www.postgresql.org/docs/current/sql-select.html)

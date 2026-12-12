@@ -125,3 +125,7 @@ Find the earliest arrival time that is earlier than every non-null arrival time 
 
 | [Previous: Compare with ANY Value](039-compare-with-any-value.md) | [All chapters](./) | [Next: Create a Table from Query Results](./041-create-table-from-query-results.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [ALL subquery expression](https://www.postgresql.org/docs/current/functions-subquery.html)

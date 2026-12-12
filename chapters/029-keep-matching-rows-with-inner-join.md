@@ -119,3 +119,7 @@ Only loans linked to a member appear. Open loans are identified by a missing ret
 
 | [Previous: Combine Related Tables with Joins](028-combine-related-tables-with-joins.md) | [All chapters](./) | [Next: Keep Every Left Row with LEFT JOIN](030-keep-every-left-row-with-left-join.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [INNER JOIN](https://www.postgresql.org/docs/current/queries-table-expressions.html)

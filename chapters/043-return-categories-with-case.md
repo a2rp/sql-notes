@@ -159,3 +159,7 @@ Use CASE to label order sizes as small, medium, or large. Define thresholds and 
 
 | [Previous: Insert Query Results into an Existing Table](./042-insert-query-results-into-table.md) | [All chapters](./) | [Next: Replace NULL Results with Defaults](./044-replace-null-results-with-defaults.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [CASE expressions](https://www.postgresql.org/docs/current/functions-conditional.html)

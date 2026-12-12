@@ -149,3 +149,7 @@ Design a read-only procedure that returns a customer's open invoices. Decide whi
 
 | [Previous: Replace NULL Results with Defaults](./044-replace-null-results-with-defaults.md) | [All chapters](./) | [Next: Write Clear SQL Comments](./046-write-clear-sql-comments.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [CREATE PROCEDURE](https://www.postgresql.org/docs/current/sql-createprocedure.html)

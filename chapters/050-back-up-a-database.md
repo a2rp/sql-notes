@@ -96,3 +96,7 @@ Write down how often a changing project database should be backed up and how you
 
 | [Previous: Remove a Database Safely](./049-remove-a-database-safely.md) | [All chapters](./) | [Next: Create a Table with a Clear Schema](./051-create-a-table-with-a-clear-schema.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PostgreSQL backup and restore](https://www.postgresql.org/docs/current/backup.html)

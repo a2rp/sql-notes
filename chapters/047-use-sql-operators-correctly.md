@@ -162,3 +162,7 @@ Write a query that selects active products in two chosen categories, with a non-
 
 | [Previous: Write Clear SQL Comments](./046-write-clear-sql-comments.md) | [All chapters](./) | [Next: Create a Database for a Learning Project](048-create-a-database.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SQL expressions and operators](https://www.postgresql.org/docs/current/sql-expressions.html)

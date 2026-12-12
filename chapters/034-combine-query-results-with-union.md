@@ -177,3 +177,7 @@ Each branch returns three compatible columns in the same order. The source label
 
 | [Previous: Compare Rows with a SELF JOIN](033-compare-rows-with-a-self-join.md) | [All chapters](./) | [Next: Keep Duplicate Rows with UNION ALL](035-keep-duplicate-results-with-union-all.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [UNION](https://www.postgresql.org/docs/current/queries-union.html)

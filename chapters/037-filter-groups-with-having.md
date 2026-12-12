@@ -139,3 +139,7 @@ Report product categories with at least five active products and an average pric
 
 | [Previous: Group Rows for Summary Reports](036-group-rows-for-summary-reports.md) | [All chapters](./) | [Next: Check Related Rows with EXISTS](./038-check-related-rows-with-exists.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [HAVING](https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-GROUP)

@@ -100,3 +100,7 @@ Write down a backup and verification plan before removing a sample database. Sta
 
 | [Previous: Create a Database for a Learning Project](./048-create-a-database.md) | [All chapters](./) | [Next: Back Up a Database](./050-back-up-a-database.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [DROP DATABASE](https://www.postgresql.org/docs/current/sql-dropdatabase.html)

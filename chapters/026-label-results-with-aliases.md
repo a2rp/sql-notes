@@ -109,3 +109,7 @@ The table alias shortens qualified names. The column aliases make the output hea
 
 | [Previous: Filter an Inclusive Range with BETWEEN](025-filter-an-inclusive-range-with-between.md) | [All chapters](./) | [Next: Solve a Query Alias Challenge](027-solve-a-query-alias-challenge.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SELECT output columns](https://www.postgresql.org/docs/current/sql-select.html)

@@ -112,3 +112,7 @@ The right-side loan row is preserved. The member's name is null if the relations
 
 | [Previous: Keep Every Left Row with LEFT JOIN](030-keep-every-left-row-with-left-join.md) | [All chapters](./) | [Next: Keep Matched and Unmatched Rows with FULL JOIN](032-keep-matched-and-unmatched-rows-with-full-join.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [RIGHT OUTER JOIN](https://www.postgresql.org/docs/current/queries-table-expressions.html)

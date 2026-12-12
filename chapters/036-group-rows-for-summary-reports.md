@@ -142,3 +142,7 @@ Create a report that groups payments by payment method and month, showing count,
 
 | [Previous: Keep Every Result Row with UNION ALL](035-keep-duplicate-results-with-union-all.md) | [All chapters](./) | [Next: Filter Groups with HAVING](./037-filter-groups-with-having.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [GROUP BY](https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-GROUP)

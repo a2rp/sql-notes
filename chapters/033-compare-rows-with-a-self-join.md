@@ -129,3 +129,7 @@ The left join preserves every employee. A null manager name indicates that the e
 
 | [Previous: Keep Matched and Unmatched Rows with FULL JOIN](032-keep-matched-and-unmatched-rows-with-full-join.md) | [All chapters](./) | [Next: Combine Query Results with UNION](034-combine-query-results-with-union.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Join tables to themselves](https://www.postgresql.org/docs/current/queries-table-expressions.html)

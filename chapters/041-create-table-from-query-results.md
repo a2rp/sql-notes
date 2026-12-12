@@ -134,3 +134,7 @@ Design a snapshot query for products below a chosen stock threshold. Decide whet
 
 | [Previous: Compare with ALL Values](./040-compare-with-all-values.md) | [All chapters](./) | [Next: Insert Query Results into an Existing Table](./042-insert-query-results-into-table.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [CREATE TABLE AS](https://www.postgresql.org/docs/current/sql-createtableas.html)

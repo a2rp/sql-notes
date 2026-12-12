@@ -119,3 +119,7 @@ The join connects the two tables, the filter chooses one member, and the sort pu
 
 | [Previous: Solve a Query Alias Challenge](027-solve-a-query-alias-challenge.md) | [All chapters](./) | [Next: Keep Matching Rows with INNER JOIN](029-keep-matching-rows-with-inner-join.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Table expressions and joins](https://www.postgresql.org/docs/current/queries-table-expressions.html)

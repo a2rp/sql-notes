@@ -149,3 +149,7 @@ Write an INSERT ... SELECT that transfers inactive user accounts to an existing 
 
 | [Previous: Create a Table from Query Results](./041-create-table-from-query-results.md) | [All chapters](./) | [Next: Return Categories with CASE](./043-return-categories-with-case.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [INSERT](https://www.postgresql.org/docs/current/sql-insert.html)

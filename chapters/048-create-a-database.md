@@ -108,3 +108,7 @@ Choose a database name for a music collection. Identify which database product y
 
 | [Previous: Use SQL Operators Correctly](./047-use-sql-operators-correctly.md) | [All chapters](./) | [Next: Remove a Database Safely](./049-remove-a-database-safely.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [CREATE DATABASE](https://www.postgresql.org/docs/current/sql-createdatabase.html)

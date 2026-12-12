@@ -158,3 +158,7 @@ Review one of your own queries. Add a short comment only where it explains a bus
 
 | [Previous: Create Reusable Queries with Stored Procedures](./045-create-reusable-queries-with-stored-procedures.md) | [All chapters](./) | [Next: Use SQL Operators Correctly](./047-use-sql-operators-correctly.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SQL lexical structure and comments](https://www.postgresql.org/docs/current/sql-syntax-lexical.html)
