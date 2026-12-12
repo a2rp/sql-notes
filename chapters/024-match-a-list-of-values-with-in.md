@@ -113,3 +113,7 @@ The list checks category membership, while `AND` adds the stock requirement.
 
 | [Previous: Use Wildcards to Match Text](023-use-wildcards-to-match-text.md) | [All chapters](./) | [Next: Filter an Inclusive Range with BETWEEN](025-filter-an-inclusive-range-with-between.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [IN predicate](https://www.postgresql.org/docs/current/functions-comparisons.html)

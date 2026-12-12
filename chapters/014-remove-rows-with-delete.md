@@ -110,3 +110,7 @@ The `SELECT` lets you inspect the affected rows before the delete. Practice dest
 
 | [Previous: Change Rows with UPDATE](013-change-rows-with-update.md) | [All chapters](./) | [Next: Limit Query Results](015-limit-query-results.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [DELETE](https://www.postgresql.org/docs/current/sql-delete.html)

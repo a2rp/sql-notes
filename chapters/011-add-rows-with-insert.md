@@ -119,3 +119,7 @@ Each value group supplies an identifier, title, and limit in the listed column o
 
 | [Previous: Exclude Matches with NOT](010-exclude-matches-with-not.md) | [All chapters](./) | [Next: Understand Missing Values with NULL](012-understand-missing-values-with-null.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [INSERT](https://www.postgresql.org/docs/current/sql-insert.html)

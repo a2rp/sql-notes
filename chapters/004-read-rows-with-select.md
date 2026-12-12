@@ -121,3 +121,7 @@ For every book, the result shows the current count plus two. No rows are changed
 
 | [Previous: Write Clear SQL Statements](003-write-clear-sql-statements.md) | [All chapters](./) | [Next: Remove Repeated Values from Results](005-remove-repeated-values-from-results.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SELECT](https://www.postgresql.org/docs/current/sql-select.html)

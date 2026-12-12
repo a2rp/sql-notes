@@ -101,3 +101,7 @@ The first count includes all matching loan rows. The second only counts rows wit
 
 | [Previous: Find the Largest Value with MAX](018-find-the-largest-value-with-max.md) | [All chapters](./) | [Next: Add Values with SUM](020-add-values-with-sum.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [COUNT aggregate](https://www.postgresql.org/docs/current/functions-aggregate.html)

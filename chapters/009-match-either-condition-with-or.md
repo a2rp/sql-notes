@@ -111,3 +111,7 @@ The city alternatives are grouped together. The identifier condition applies to 
 
 | [Previous: Combine Conditions with AND](008-combine-conditions-with-and.md) | [All chapters](./) | [Next: Exclude Matches with NOT](010-exclude-matches-with-not.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Logical operators](https://www.postgresql.org/docs/current/functions-logical.html)

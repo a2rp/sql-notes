@@ -120,3 +120,7 @@ This excludes rows whose category matches either listed value. If category may b
 
 | [Previous: Match Either Condition with OR](009-match-either-condition-with-or.md) | [All chapters](./) | [Next: Add Rows with INSERT](011-add-rows-with-insert.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Logical operators](https://www.postgresql.org/docs/current/functions-logical.html)

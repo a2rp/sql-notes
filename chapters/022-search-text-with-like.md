@@ -116,3 +116,7 @@ The pattern can match text before and after `Atlas`, while the second condition 
 
 | [Previous: Calculate Average Values with AVG](021-calculate-average-values-with-avg.md) | [All chapters](./) | [Next: Use Wildcards to Match Text](023-use-wildcards-to-match-text.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Pattern matching](https://www.postgresql.org/docs/current/functions-matching.html)

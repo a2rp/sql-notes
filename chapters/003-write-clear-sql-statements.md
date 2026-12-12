@@ -193,3 +193,7 @@ The statement selects two named columns and uses a numeric identifier value in i
 
 | [Previous: Understand How SQL Works](002-understand-how-sql-works.md) | [All chapters](./) | [Next: Read Rows with SELECT](004-read-rows-with-select.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SQL commands](https://www.postgresql.org/docs/current/sql-commands.html)

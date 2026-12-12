@@ -110,3 +110,7 @@ The upper bound includes all times on October 31 without including midnight on N
 
 | [Previous: Match a List of Values with IN](024-match-a-list-of-values-with-in.md) | [All chapters](./) | [Next: Label Results with Aliases](026-label-results-with-aliases.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [BETWEEN predicate](https://www.postgresql.org/docs/current/functions-comparison.html)

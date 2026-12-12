@@ -104,3 +104,7 @@ The filter keeps positive values and the aggregate adds those counts. If no rows
 
 | [Previous: Count Rows and Values](019-count-rows-and-values.md) | [All chapters](./) | [Next: Calculate Average Values with AVG](021-calculate-average-values-with-avg.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SUM aggregate](https://www.postgresql.org/docs/current/functions-aggregate.html)

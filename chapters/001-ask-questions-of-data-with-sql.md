@@ -254,3 +254,7 @@ The table stores each workshop as a row. The final query returns the three reque
 
 | [All chapters](./) | [Next: Understand How SQL Works](002-understand-how-sql-works.md) |
 | --- | ---: |
+
+## References
+
+- [PostgreSQL SQL documentation](https://www.postgresql.org/docs/current/sql.html)

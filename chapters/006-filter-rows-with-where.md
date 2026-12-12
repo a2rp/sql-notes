@@ -133,3 +133,7 @@ WHERE city = 'Bengaluru'
 
 | [Previous: Remove Repeated Values from Results](005-remove-repeated-values-from-results.md) | [All chapters](./) | [Next: Sort Query Results](007-sort-query-results.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [WHERE clause](https://www.postgresql.org/docs/current/sql-select.html)

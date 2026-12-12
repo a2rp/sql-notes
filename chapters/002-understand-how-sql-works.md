@@ -176,3 +176,7 @@ The `CREATE TABLE` statement defines the shape, `INSERT` adds a record, and `SEL
 
 | [Previous: Ask Questions of Data with SQL](001-ask-questions-of-data-with-sql.md) | [All chapters](./) | [Next: Write Clear SQL Statements](003-write-clear-sql-statements.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PostgreSQL SQL syntax](https://www.postgresql.org/docs/current/sql-syntax.html)

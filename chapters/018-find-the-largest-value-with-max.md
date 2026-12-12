@@ -117,3 +117,7 @@ The same category condition appears in the outer query and the subquery, so the 
 
 | [Previous: Find Minimum and Maximum Values](017-find-minimum-and-maximum-values.md) | [All chapters](./) | [Next: Count Rows and Values](019-count-rows-and-values.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [MAX aggregate](https://www.postgresql.org/docs/current/functions-aggregate.html)

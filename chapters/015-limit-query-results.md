@@ -126,3 +126,7 @@ The ordering makes the selected three meaningful. On a database that uses `LIMIT
 
 | [Previous: Remove Rows with DELETE](014-remove-rows-with-delete.md) | [All chapters](./) | [Next: Summarize Data with Aggregate Functions](016-summarize-data-with-aggregate-functions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [LIMIT and OFFSET](https://www.postgresql.org/docs/current/queries-limit.html)

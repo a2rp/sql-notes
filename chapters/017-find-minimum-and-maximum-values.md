@@ -101,3 +101,7 @@ The filter removes zero and negative counts before the two aggregates calculate 
 
 | [Previous: Summarize Data with Aggregate Functions](016-summarize-data-with-aggregate-functions.md) | [All chapters](./) | [Next: Find the Largest Value with MAX](018-find-the-largest-value-with-max.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Aggregate functions](https://www.postgresql.org/docs/current/functions-aggregate.html)

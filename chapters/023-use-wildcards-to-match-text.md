@@ -123,3 +123,7 @@ Both patterns must match. If your database uses case-sensitive matching, adjust 
 
 | [Previous: Search Text with LIKE](022-search-text-with-like.md) | [All chapters](./) | [Next: Match a List of Values with IN](024-match-a-list-of-values-with-in.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Pattern matching](https://www.postgresql.org/docs/current/functions-matching.html)

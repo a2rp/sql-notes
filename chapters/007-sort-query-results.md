@@ -125,3 +125,7 @@ The second sort key gives a stable readable order for branches in the same city.
 
 | [Previous: Filter Rows with WHERE](006-filter-rows-with-where.md) | [All chapters](./) | [Next: Combine Conditions with AND](008-combine-conditions-with-and.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [ORDER BY](https://www.postgresql.org/docs/current/queries-order.html)

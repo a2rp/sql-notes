@@ -100,3 +100,7 @@ The first average includes zero counts and skips nulls. The second includes only
 
 | [Previous: Add Values with SUM](020-add-values-with-sum.md) | [All chapters](./) | [Next: Search Text with LIKE](022-search-text-with-like.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [AVG aggregate](https://www.postgresql.org/docs/current/functions-aggregate.html)

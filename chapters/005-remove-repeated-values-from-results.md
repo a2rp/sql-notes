@@ -117,3 +117,7 @@ If a city has multiple branch names, each different pair remains in the result.
 
 | [Previous: Read Rows with SELECT](004-read-rows-with-select.md) | [All chapters](./) | [Next: Filter Rows with WHERE](006-filter-rows-with-where.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SELECT DISTINCT](https://www.postgresql.org/docs/current/sql-select.html)

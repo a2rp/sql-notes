@@ -122,3 +122,7 @@ The parentheses ensure the copy requirement applies to both categories.
 
 | [Previous: Sort Query Results](007-sort-query-results.md) | [All chapters](./) | [Next: Match Either Condition with OR](009-match-either-condition-with-or.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Logical operators](https://www.postgresql.org/docs/current/functions-logical.html)

@@ -133,3 +133,7 @@ Because of the final condition, this update only affects member 44 if their emai
 
 | [Previous: Understand Missing Values with NULL](012-understand-missing-values-with-null.md) | [All chapters](./) | [Next: Remove Rows with DELETE](014-remove-rows-with-delete.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [UPDATE](https://www.postgresql.org/docs/current/sql-update.html)

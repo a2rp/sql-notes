@@ -115,3 +115,7 @@ The null predicate checks that a category is present. The numeric comparison ind
 
 | [Previous: Add Rows with INSERT](011-add-rows-with-insert.md) | [All chapters](./) | [Next: Change Rows with UPDATE](013-change-rows-with-update.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [NULL values](https://www.postgresql.org/docs/current/functions-comparison.html)

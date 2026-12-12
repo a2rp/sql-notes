@@ -116,3 +116,7 @@ The aliases label the summary columns. The next lessons study each aggregate sep
 
 | [Previous: Limit Query Results](015-limit-query-results.md) | [All chapters](./) | [Next: Find Minimum and Maximum Values](017-find-minimum-and-maximum-values.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Aggregate functions](https://www.postgresql.org/docs/current/functions-aggregate.html)
