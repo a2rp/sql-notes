@@ -137,3 +137,7 @@ FETCH FIRST 5 ROWS ONLY;
 
 | [Previous: Control Database Access with Roles and Permissions](./084-control-database-access-with-roles-and-permissions.md) | [All chapters](./) | [Next: Create Stored Functions, Triggers, and Error Handling](./086-create-stored-functions-triggers-and-error-handling.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [EXPLAIN](https://www.postgresql.org/docs/current/sql-explain.html)

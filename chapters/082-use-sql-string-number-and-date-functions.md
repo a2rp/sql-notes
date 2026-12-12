@@ -144,3 +144,7 @@ Choose five functions from your database's reference, test them with ordinary, e
 
 | [Previous: Design Relational Schemas and Normalize Data](./081-design-relational-schemas-and-normalize-data.md) | [All chapters](./) | [Next: Use Truncate, Temporary Tables, and Upserts](./083-use-truncate-temporary-tables-and-upserts.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Functions and operators](https://www.postgresql.org/docs/current/functions.html)

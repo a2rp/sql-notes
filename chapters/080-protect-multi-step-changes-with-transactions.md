@@ -148,3 +148,7 @@ Design a transaction for reserving the final seat in a class. Decide how your qu
 
 | [Previous: Analyze Rows with Window Functions](./079-analyze-rows-with-window-functions.md) | [All chapters](./) | [Next: Design Relational Schemas and Normalize Data](./081-design-relational-schemas-and-normalize-data.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Transactions](https://www.postgresql.org/docs/current/tutorial-transactions.html)

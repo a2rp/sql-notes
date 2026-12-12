@@ -171,3 +171,7 @@ Rewrite a multi-level nested query as named CTEs. Compare both versions for read
 
 | [Previous: Use Subqueries to Answer Layered Questions](./077-use-subqueries-to-answer-layered-questions.md) | [All chapters](./) | [Next: Analyze Rows with Window Functions](./079-analyze-rows-with-window-functions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [WITH queries (CTEs)](https://www.postgresql.org/docs/current/queries-with.html)

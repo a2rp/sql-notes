@@ -94,3 +94,7 @@ Both queries sort by date and then unique order ID so ties have a deterministic 
 
 | [Previous: Manage Schema Changes, Migrations, and Backups](./087-manage-schema-changes-migrations-and-backups.md) | [All chapters](./) | [Next: Build a SQL Capstone and Complete the Final Review](./089-build-a-sql-capstone-and-complete-the-final-review.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PostgreSQL SQL reference](https://www.postgresql.org/docs/current/sql.html)

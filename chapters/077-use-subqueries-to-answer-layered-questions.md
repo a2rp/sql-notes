@@ -171,3 +171,7 @@ Write one scalar, one IN, one correlated, and one derived-table subquery for a s
 
 | [Previous: Find Common and Different Query Rows](./076-find-common-and-different-query-rows.md) | [All chapters](./) | [Next: Organize Complex Queries with CTEs](./078-organize-complex-queries-with-ctes.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Subquery expressions](https://www.postgresql.org/docs/current/functions-subquery.html)

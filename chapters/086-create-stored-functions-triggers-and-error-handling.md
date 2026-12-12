@@ -119,3 +119,7 @@ The result is `55.00`. This routine has no side effects; other databases use dif
 
 | [Previous: Read Query Plans and Improve SQL Performance](./085-read-query-plans-and-improve-sql-performance.md) | [All chapters](./) | [Next: Manage Schema Changes, Migrations, and Backups](./087-manage-schema-changes-migrations-and-backups.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PL/pgSQL functions and triggers](https://www.postgresql.org/docs/current/plpgsql.html)

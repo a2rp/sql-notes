@@ -101,3 +101,7 @@ The partial index allows multiple shipments without a tracking code while keepin
 
 | [Previous: Create Stored Functions, Triggers, and Error Handling](./086-create-stored-functions-triggers-and-error-handling.md) | [All chapters](./) | [Next: Compare SQL Dialects and Choose Portable Patterns](./088-compare-sql-dialects-and-choose-portable-patterns.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Backup and restore](https://www.postgresql.org/docs/current/backup.html)

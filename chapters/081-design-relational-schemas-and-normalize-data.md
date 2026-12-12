@@ -144,3 +144,7 @@ Draw an ER diagram for a clinic appointment system. Mark primary keys, foreign k
 
 | [Previous: Protect Multi-Step Changes with Transactions](./080-protect-multi-step-changes-with-transactions.md) | [All chapters](./) | [Next: Use SQL String, Number, and Date Functions](./082-use-sql-string-number-and-date-functions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Database design](https://www.postgresql.org/docs/current/ddl.html)

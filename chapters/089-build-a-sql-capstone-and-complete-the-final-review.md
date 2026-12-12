@@ -290,3 +290,7 @@ The left join preserves never-loaned books, `COUNT(l.loan_id)` gives them a zero
 
 | [Previous: Compare SQL Dialects and Choose Portable Patterns](./088-compare-sql-dialects-and-choose-portable-patterns.md) | [All chapters](./) | Course complete |
 | --- | :---: | ---: |
+
+## References
+
+- [PostgreSQL tutorial](https://www.postgresql.org/docs/current/tutorial.html)

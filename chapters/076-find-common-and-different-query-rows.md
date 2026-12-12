@@ -133,3 +133,7 @@ Find customers present in both an email list and a purchase table, then find cus
 
 | [Previous: Practice SQL with Complete Examples](./075-practice-sql-with-complete-examples.md) | [All chapters](./) | [Next: Use Subqueries to Answer Layered Questions](./077-use-subqueries-to-answer-layered-questions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Combining queries with UNION, INTERSECT, EXCEPT](https://www.postgresql.org/docs/current/queries-union.html)

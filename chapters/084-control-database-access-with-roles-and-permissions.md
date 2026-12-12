@@ -121,3 +121,7 @@ This is PostgreSQL-style SQL. Account membership and view ownership rules depend
 
 | [Previous: Use TRUNCATE, Temporary Tables, and Upserts](./083-use-truncate-temporary-tables-and-upserts.md) | [All chapters](./) | [Next: Read Query Plans and Improve SQL Performance](./085-read-query-plans-and-improve-sql-performance.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Database roles](https://www.postgresql.org/docs/current/user-manag.html)

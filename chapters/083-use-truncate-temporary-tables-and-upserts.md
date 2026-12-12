@@ -140,3 +140,7 @@ Write a safe refresh plan for a daily staging table. Decide whether to truncate 
 
 | [Previous: Use SQL String, Number, and Date Functions](./082-use-sql-string-number-and-date-functions.md) | [All chapters](./) | [Next: Control Database Access with Roles and Permissions](./084-control-database-access-with-roles-and-permissions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [TRUNCATE](https://www.postgresql.org/docs/current/sql-truncate.html)

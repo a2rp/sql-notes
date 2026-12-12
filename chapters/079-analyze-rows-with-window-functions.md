@@ -177,3 +177,7 @@ Create a running monthly sales total by store and use LAG to calculate the chang
 
 | [Previous: Organize Complex Queries with CTEs](./078-organize-complex-queries-with-ctes.md) | [All chapters](./) | [Next: Protect Multi-Step Changes with Transactions](./080-protect-multi-step-changes-with-transactions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
