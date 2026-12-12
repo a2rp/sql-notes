@@ -137,3 +137,7 @@ Choose a two-column unique key for a table that stores each player's result in e
 
 | [Previous: Require Values with NOT NULL](./055-require-values-with-not-null.md) | [All chapters](./) | [Next: Identify Rows with a Primary Key](./057-identify-rows-with-a-primary-key.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [UNIQUE constraint](https://www.postgresql.org/docs/current/ddl-constraints.html)

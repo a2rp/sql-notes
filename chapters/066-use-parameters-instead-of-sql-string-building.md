@@ -140,3 +140,7 @@ Add a parameterized status filter and a safe allowlisted sort option to a report
 
 | [Previous: Understand SQL Injection Risks](./065-understand-sql-injection-risks.md) | [All chapters](./) | [Next: Prepare Statements for Repeated Queries](./067-prepare-statements-for-repeated-queries.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PostgreSQL parameterized queries](https://www.postgresql.org/docs/current/libpq-exec.html)

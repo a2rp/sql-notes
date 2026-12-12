@@ -123,3 +123,7 @@ Translate a LIMIT query into SQL Server syntax. Preserve the intended ordering a
 
 | [Previous: Read MySQL Syntax Examples](./071-read-mysql-syntax-examples.md) | [All chapters](./) | [Next: Read Microsoft Access SQL Examples](./073-read-microsoft-access-sql-examples.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Transact-SQL reference](https://learn.microsoft.com/en-us/sql/t-sql/language-reference)

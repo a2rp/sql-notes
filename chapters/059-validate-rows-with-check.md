@@ -141,3 +141,7 @@ Write two separate constraints for an optional percentage discount: one to allow
 
 | [Previous: Connect Tables with Foreign Keys](./058-connect-tables-with-foreign-keys.md) | [All chapters](./) | [Next: Supply Missing Values with DEFAULT](./060-supply-missing-values-with-default.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [CHECK constraint](https://www.postgresql.org/docs/current/ddl-constraints.html)

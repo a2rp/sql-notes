@@ -120,3 +120,7 @@ Create a view that exposes only course title and publication status to a reporti
 
 | [Previous: Store and Compare Dates Correctly](./063-store-and-compare-dates-correctly.md) | [All chapters](./) | [Next: Understand SQL Injection Risks](./065-understand-sql-injection-risks.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [CREATE VIEW](https://www.postgresql.org/docs/current/sql-createview.html)

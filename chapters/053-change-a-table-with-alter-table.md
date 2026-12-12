@@ -121,3 +121,7 @@ Plan a migration that renames a column used by an application. Include a compati
 
 | [Previous: Remove a Table Safely](./052-remove-a-table-safely.md) | [All chapters](./) | [Next: Protect Data with Constraints](./054-protect-data-with-constraints.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [ALTER TABLE](https://www.postgresql.org/docs/current/sql-altertable.html)

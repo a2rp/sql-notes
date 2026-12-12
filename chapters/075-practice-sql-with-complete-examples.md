@@ -192,3 +192,7 @@ This completes the current SQL chapter sequence. Continue practicing by changing
 
 | [Previous: Use the SQL Learning Quick Reference](./074-use-the-sql-learning-quick-reference.md) | [All chapters](./) | [Next: Find Common and Different Query Rows](076-find-common-and-different-query-rows.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PostgreSQL tutorial](https://www.postgresql.org/docs/current/tutorial.html)

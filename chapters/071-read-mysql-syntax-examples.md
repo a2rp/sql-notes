@@ -118,3 +118,7 @@ Run these examples against the MySQL version you use. Record which type names, S
 
 | [Previous: Recognize SQL Keywords and Their Roles](./070-recognize-sql-keywords-and-their-roles.md) | [All chapters](./) | [Next: Read SQL Server Syntax Examples](./072-read-sql-server-syntax-examples.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [MySQL Reference Manual](https://dev.mysql.com/doc/refman/8.4/en/)

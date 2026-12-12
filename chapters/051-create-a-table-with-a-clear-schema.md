@@ -152,3 +152,7 @@ Add a CHECK constraint to reject negative capacity and a DEFAULT for a new cours
 
 | [Previous: Back Up a Database](./050-back-up-a-database.md) | [All chapters](./) | [Next: Remove a Table Safely](./052-remove-a-table-safely.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [CREATE TABLE](https://www.postgresql.org/docs/current/sql-createtable.html)

@@ -107,3 +107,7 @@ Inspect a slow query, identify its filter and join columns, and propose one inde
 
 | [Previous: Supply Missing Values with DEFAULT](./060-supply-missing-values-with-default.md) | [All chapters](./) | [Next: Generate Sequential IDs Automatically](./062-generate-sequential-ids-automatically.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Indexes](https://www.postgresql.org/docs/current/indexes.html)

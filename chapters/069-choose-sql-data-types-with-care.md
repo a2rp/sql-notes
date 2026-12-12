@@ -118,3 +118,7 @@ For each field in a small event registration form, choose a type and explain its
 
 | [Previous: Connect to a Hosted Database](./068-connect-to-a-hosted-database.md) | [All chapters](./) | [Next: Recognize SQL Keywords and Their Roles](./070-recognize-sql-keywords-and-their-roles.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Data types](https://www.postgresql.org/docs/current/datatype.html)

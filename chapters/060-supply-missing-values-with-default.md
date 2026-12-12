@@ -125,3 +125,7 @@ Create an orders table where currency defaults to USD, status defaults to pendin
 
 | [Previous: Validate Rows with CHECK](./059-validate-rows-with-check.md) | [All chapters](./) | [Next: Create an Index for Faster Lookups](./061-create-an-index-for-faster-lookups.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [DEFAULT values](https://www.postgresql.org/docs/current/ddl-default.html)

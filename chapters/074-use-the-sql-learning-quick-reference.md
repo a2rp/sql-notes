@@ -162,3 +162,7 @@ Keep this chapter as a pattern reminder. For an actual project, verify every dia
 
 | [Previous: Read Microsoft Access SQL Examples](./073-read-microsoft-access-sql-examples.md) | [All chapters](./) | [Next: Practice SQL with Complete Examples](./075-practice-sql-with-complete-examples.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PostgreSQL SQL reference](https://www.postgresql.org/docs/current/sql.html)

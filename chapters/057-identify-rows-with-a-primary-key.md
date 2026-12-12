@@ -123,3 +123,7 @@ Choose a primary key for an order-item table. Explain whether order_id and produ
 
 | [Previous: Prevent Duplicate Values with UNIQUE](./056-prevent-duplicate-values-with-unique.md) | [All chapters](./) | [Next: Connect Tables with Foreign Keys](./058-connect-tables-with-foreign-keys.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Primary keys](https://www.postgresql.org/docs/current/ddl-constraints.html)

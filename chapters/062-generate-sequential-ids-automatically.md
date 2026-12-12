@@ -122,3 +122,7 @@ Create the same table using the identity syntax for your chosen database. Identi
 
 | [Previous: Create an Index for Faster Lookups](./061-create-an-index-for-faster-lookups.md) | [All chapters](./) | [Next: Store and Compare Dates Correctly](./063-store-and-compare-dates-correctly.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Identity columns](https://www.postgresql.org/docs/current/ddl-identity-columns.html)

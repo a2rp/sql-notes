@@ -123,3 +123,7 @@ Prepare a repeated update for a batch of records. Bind each record's values and 
 
 | [Previous: Use Parameters Instead of SQL String Building](./066-use-parameters-instead-of-sql-string-building.md) | [All chapters](./) | [Next: Connect an Application to a Hosted Database](./068-connect-to-a-hosted-database.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PREPARE](https://www.postgresql.org/docs/current/sql-prepare.html)

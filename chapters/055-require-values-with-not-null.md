@@ -128,3 +128,7 @@ Write a migration plan for making a profile's display name required. Include how
 
 | [Previous: Protect Data with Constraints](./054-protect-data-with-constraints.md) | [All chapters](./) | [Next: Prevent Duplicate Values with UNIQUE](./056-prevent-duplicate-values-with-unique.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [NOT NULL constraint](https://www.postgresql.org/docs/current/ddl-constraints.html)

@@ -141,3 +141,7 @@ Design constraints for a booking table that requires a date, limits party size t
 
 | [Previous: Change a Table with ALTER TABLE](./053-change-a-table-with-alter-table.md) | [All chapters](./) | [Next: Require Values with NOT NULL](./055-require-values-with-not-null.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Constraints](https://www.postgresql.org/docs/current/ddl-constraints.html)

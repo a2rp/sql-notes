@@ -153,3 +153,7 @@ Decide whether deleting a course should be blocked, cascade to enrollments, or m
 
 | [Previous: Identify Rows with a Primary Key](./057-identify-rows-with-a-primary-key.md) | [All chapters](./) | [Next: Validate Rows with CHECK](./059-validate-rows-with-check.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Foreign keys](https://www.postgresql.org/docs/current/ddl-constraints.html)

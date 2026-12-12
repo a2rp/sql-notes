@@ -116,3 +116,7 @@ Take an Access query with TOP and a date literal. Identify which parts belong to
 
 | [Previous: Read SQL Server Syntax Examples](./072-read-sql-server-syntax-examples.md) | [All chapters](./) | [Next: Use the SQL Learning Quick Reference](./074-use-the-sql-learning-quick-reference.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Access SQL reference](https://support.microsoft.com/en-us/office/access-sql-basic-concepts-vocabulary-and-syntax-444d0303-cde1-424e-9a74-e8dc3e460671)

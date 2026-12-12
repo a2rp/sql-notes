@@ -124,3 +124,7 @@ Take a query you already know and label each keyword's purpose. Note any product
 
 | [Previous: Choose SQL Data Types with Care](./069-choose-sql-data-types-with-care.md) | [All chapters](./) | [Next: Read MySQL Syntax Examples](./071-read-mysql-syntax-examples.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SQL lexical structure](https://www.postgresql.org/docs/current/sql-syntax-lexical.html)

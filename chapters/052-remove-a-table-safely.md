@@ -99,3 +99,7 @@ Decide whether a cleanup task should use DELETE, TRUNCATE, or DROP TABLE. State 
 
 | [Previous: Create a Table with a Clear Schema](./051-create-a-table-with-a-clear-schema.md) | [All chapters](./) | [Next: Change a Table with ALTER TABLE](./053-change-a-table-with-alter-table.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [DROP TABLE](https://www.postgresql.org/docs/current/sql-droptable.html)

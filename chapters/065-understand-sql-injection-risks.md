@@ -103,3 +103,7 @@ Review a query in your own application. Identify every user-controlled value and
 
 | [Previous: Create Reusable Read-Only Views](./064-create-reusable-read-only-views.md) | [All chapters](./) | [Next: Use Parameters Instead of SQL String Building](./066-use-parameters-instead-of-sql-string-building.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [OWASP SQL Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)

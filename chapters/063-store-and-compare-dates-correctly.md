@@ -124,3 +124,7 @@ Write start and end parameters for a quarterly report. Make the end exclusive an
 
 | [Previous: Generate Sequential IDs Automatically](./062-generate-sequential-ids-automatically.md) | [All chapters](./) | [Next: Create Reusable Read-Only Views](./064-create-reusable-read-only-views.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Date and time types](https://www.postgresql.org/docs/current/datatype-datetime.html)

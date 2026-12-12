@@ -86,3 +86,7 @@ Create a deployment checklist covering TLS, network allowlisting, least privileg
 
 | [Previous: Prepare Statements for Repeated Queries](./067-prepare-statements-for-repeated-queries.md) | [All chapters](./) | [Next: Choose SQL Data Types with Care](./069-choose-sql-data-types-with-care.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PostgreSQL connection strings](https://www.postgresql.org/docs/current/libpq-connect.html)
